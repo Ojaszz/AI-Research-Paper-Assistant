@@ -1,0 +1,37 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Data & vector store
+data/*
+!data/.gitkeep
+index.faiss
+index.pkl
+
+# Streamlit
+.streamlit/
+
+# macOS
+.Store
+Thumbs.db
